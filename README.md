@@ -9,11 +9,43 @@ This project demonstrates a unique approach to creating and managing a 3D scene 
 - Dynamic window management and state synchronization using localStorage.
 
 ## Installation
-Clone the repository and open `index.html` in your browser to start exploring the 3D scene.
+Clone the repository:
 
 ```
 git clone https://github.com/bgstaal/multipleWindow3dScene
 ```
+
+## Running the Project
+
+**Important:** This project uses ES6 modules, which require a local HTTP server to run. You cannot simply open `index.html` directly in your browser due to CORS restrictions.
+
+### Using Python (Recommended)
+If you have Python installed, navigate to the project directory and run:
+
+```bash
+python -m http.server 8000
+```
+
+Then open your browser and navigate to:
+```
+http://localhost:8000
+```
+
+### Using Node.js
+If you have Node.js installed, you can use `http-server`:
+
+```bash
+npx http-server -p 8000
+```
+
+Then open your browser and navigate to:
+```
+http://localhost:8000
+```
+
+### Using VS Code
+If you're using VS Code, you can install the "Live Server" extension and right-click on `index.html` → "Open with Live Server".
+
 ## Usage
 The main application logic is contained within `main.js` and `WindowManager.js`. The 3D scene is rendered in `index.html`, which serves as the entry point of the application.
 
