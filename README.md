@@ -12,7 +12,7 @@ This project demonstrates a unique approach to creating and managing a 3D scene 
 Clone the repository:
 
 ```
-git clone https://github.com/bgstaal/multipleWindow3dScene
+git clone https://github.com/techspire0924/multipleWindow3dScene
 ```
 
 ## Running the Project
@@ -67,7 +67,3 @@ This project is open-sourced under the MIT License.
 
 ## Acknowledgments
 - The Three.js team for their comprehensive 3D library.
-- x.com/didntdrinkwater for this readme.
-
-## Contact
-For more information and updates, follow [@_nonfigurativ_](https://twitter.com/_nonfigurativ_) on Twitter.
